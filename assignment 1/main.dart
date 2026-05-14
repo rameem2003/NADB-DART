@@ -18,8 +18,9 @@ void main() {
 
     String? input = stdin.readLineSync();
 
-    expenses[category] =
-        input == null || input.isEmpty ? null : double.parse(input);
+    expenses[category] = input == null || input.isEmpty
+        ? null
+        : double.parse(input); // Handle null or empty input as zero
   }
 
   // Calculate total expenses
